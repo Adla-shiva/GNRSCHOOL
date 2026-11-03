@@ -5,7 +5,7 @@ const PrivacyPolicy: React.FC = () => {
   return (
     <section className="container legal-page">
       <h2>Privacy Policy</h2>
-      <p><strong>Last Updated: October 2026</strong></p>
+      <p><strong>Last Updated: November 2026</strong></p>
       <p>
         GNR Aditya School and GNR Institutions ("we", "our", or "the School") respect the privacy of students,
         parents, guardians, staff, visitors, and other users of our website. This Privacy Policy explains how we
@@ -44,6 +44,12 @@ const PrivacyPolicy: React.FC = () => {
       </ul>
 
       <h3>3. Communication With You</h3>
+      <p>
+        <strong>To Communicate with You:</strong> We may use your information to respond to your inquiries, provide
+        customer service support, send you important information about the services, and send you marketing
+        communications (with your consent) via different channels, including but not limited to SMS, Email,
+        WhatsApp, and Voice.
+      </p>
       <p>
         By submitting your details through our website (including the Contact Us form) and accepting this Privacy
         Policy, you agree that the School may contact you on the phone number and email address you provide,
