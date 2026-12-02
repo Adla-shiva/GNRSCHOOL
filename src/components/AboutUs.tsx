@@ -7,19 +7,20 @@ const AboutUs: React.FC = () => {
         <div className="flex-1-500">
           <h2>About Our Institutions</h2>
           <p className="text-lead">
-            At Our School we are dedicated to nurturing young minds with a perfect blend of academics, values, and innovation. 
-            We offer quality education from Nursery to X standard with both day and residential options. Our modern teaching 
-            methods make learning engaging and effective. 
+            G.N.R Group of Institutions is run by the Aditya Educational Society, and all of our schools come under this
+            society. Together, our institutions are dedicated to nurturing young minds through a perfect blend of
+            academics, values, and innovation.
           </p>
           <p className="text-lead">
-            The school also provides exclusive IIT Foundation and competitive exam coaching. At Our School, we prepare 
-            students to succeed in school and beyond.
+            Our schools offer quality education from Nursery to X standard, with both day and residential options. Our
+            modern teaching methods make learning engaging and effective. We also provide IIT Foundation and competitive
+            exam coaching, preparing students to succeed in school and beyond.
           </p>
           <p className="text-lead">
-            The G.N.R Group of Institutions also guides students toward some of the most sought-after entrance
-            examinations and admissions, including Olympiads, Rukmapur Sainik School, Navodaya, Ekalavya Residential
-            Model School, Gurukula, and All India Sainik School. This preparation is available at G.N.R Aditya High
-            School, MLA Camp Office Road, Achampet 509 375, Dist. Nagarkurnool, and at our other campuses.
+            Our students are also guided toward some of the most sought-after entrance examinations and admissions,
+            including Olympiads, Rukmapur Sainik School, Navodaya, Ekalavya Residential Model School, Gurukula, and All
+            India Sainik School. This preparation is available at G.N.R Aditya High School, MLA Camp Office Road,
+            Achampet 509 375, Dist. Nagarkurnool, and at our other campuses.
           </p>
         </div>
         <div className="flex-1-400">
