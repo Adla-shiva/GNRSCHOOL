@@ -15,6 +15,12 @@ const AboutUs: React.FC = () => {
             The school also provides exclusive IIT Foundation and competitive exam coaching. At Our School, we prepare 
             students to succeed in school and beyond.
           </p>
+          <p className="text-lead">
+            The G.N.R Group of Institutions also guides students toward some of the most sought-after entrance
+            examinations and admissions, including Olympiads, Rukmapur Sainik School, Navodaya, Ekalavya Residential
+            Model School, Gurukula, and All India Sainik School. This preparation is available at G.N.R Aditya High
+            School, MLA Camp Office Road, Achampet 509 375, Dist. Nagarkurnool, and at our other campuses.
+          </p>
         </div>
         <div className="flex-1-400">
           <img 
