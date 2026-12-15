@@ -55,7 +55,7 @@ const Home: React.FC = () => {
         <div className="flex-1-500">
           <h2>Robotic Technology & Future</h2>
           <p className="text-lead">
-            GNR Institutions have introduced robotics technology for students, offering an exciting opportunity to learn new and innovative skills. Through hands-on activities and smart tools, students are now exploring coding, robotics, and problem-solving in a fun and engaging way.
+            GNR Institutions (Aditya Educational Society) have introduced robotics technology for students, offering an exciting opportunity to learn new and innovative skills. Through hands-on activities and smart tools, students are now exploring coding, robotics, and problem-solving in a fun and engaging way.
           </p>
           <p className="text-lead">
             Today, robotics is widely used in education to make learning more interactive and practical. Students can build and program robots, which helps them understand real-world applications of science and math. It also improves their creativity, teamwork, and logical thinking. This new learning experience sparks curiosity and builds a strong foundation for future success in the digital and tech-driven world.
@@ -122,6 +122,7 @@ const Home: React.FC = () => {
         <div className="flex-1-500">
           <h2 style={{ marginBottom: '0.5rem', color: 'var(--primary-color)' }}>Dr. Y. HALA RAJU</h2>
           <h3 style={{ fontSize: '1.3rem', marginTop: 0, color: 'var(--text-light)' }}>Chairman ( GNR Group of Institutions )</h3>
+          <h3 style={{ fontSize: '1.05rem', fontWeight: 500, marginTop: '-0.5rem', color: 'var(--text-light)' }}>Aditya Educational Society</h3>
           <p className="text-lead" style={{ fontSize: '1.15rem' }}>
             <strong>Qualifications:</strong> M.A ( Telugu & Sociology ), B.Ed.<br/>
           </p><p className="text-lead" style={{ fontSize: '1.15rem' }}>

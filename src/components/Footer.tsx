@@ -12,7 +12,7 @@ const Footer: React.FC<FooterProps> = ({ setActiveTab }) => {
         
         <div className="footer-col">
           <h4 className="footer-heading">{SCHOOL_INFO.name}</h4>
-          <p>&copy; {new Date().getFullYear()} All rights reserved.</p>
+          <p>&copy; Aditya Educational Society {new Date().getFullYear()}. All rights reserved.</p>
         </div>
 
         <div className="footer-col">
