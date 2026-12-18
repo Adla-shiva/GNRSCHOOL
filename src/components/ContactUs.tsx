@@ -14,6 +14,9 @@ const ContactUs: React.FC = () => {
     const body = new URLSearchParams();
     body.append(GOOGLE_FORM.fields.name, String(data.get('name') ?? ''));
     body.append(GOOGLE_FORM.fields.email, String(data.get('email') ?? ''));
+    if (GOOGLE_FORM.fields.phone) {
+      body.append(GOOGLE_FORM.fields.phone, String(data.get('phone') ?? ''));
+    }
     body.append(GOOGLE_FORM.fields.message, String(data.get('message') ?? ''));
 
     setStatus('sending');
@@ -38,6 +41,17 @@ const ContactUs: React.FC = () => {
           <form className="form-group" onSubmit={handleSubmit}>
             <input type="text" name="name" placeholder="Your Name" className="form-input" required />
             <input type="email" name="email" placeholder="Your Email" className="form-input" required />
+            <input
+              type="tel"
+              name="phone"
+              placeholder="Your Phone Number"
+              className="form-input"
+              inputMode="tel"
+              autoComplete="tel"
+              pattern="[0-9+\-\s()]{10,15}"
+              title="Enter a valid phone number (10–15 digits)"
+              required
+            />
             <textarea name="message" placeholder="Your Message" rows={5} className="form-input" required></textarea>
             <label className="consent-label">
               <input type="checkbox" name="consent" required />

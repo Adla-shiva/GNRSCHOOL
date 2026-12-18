@@ -19,6 +19,9 @@ export const GOOGLE_FORM = {
   fields: {
     name: 'entry.733843523',
     email: 'entry.64557627',
+    // Add a "Phone" short-answer question to the Google Form and paste its
+    // entry ID here (e.g. 'entry.123456789'); until then the phone isn't sent.
+    phone: '',
     message: 'entry.903955507',
   },
 };
