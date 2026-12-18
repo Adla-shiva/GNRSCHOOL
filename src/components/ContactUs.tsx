@@ -46,10 +46,14 @@ const ContactUs: React.FC = () => {
               name="phone"
               placeholder="Your Phone Number"
               className="form-input"
-              inputMode="tel"
-              autoComplete="tel"
-              pattern="[0-9+\-\s()]{10,15}"
-              title="Enter a valid phone number (10–15 digits)"
+              inputMode="numeric"
+              autoComplete="tel-national"
+              maxLength={10}
+              pattern="[0-9]{10}"
+              title="Enter a 10-digit phone number"
+              onInput={(e) => {
+                e.currentTarget.value = e.currentTarget.value.replace(/\D/g, '');
+              }}
               required
             />
             <textarea name="message" placeholder="Your Message" rows={5} className="form-input" required></textarea>
